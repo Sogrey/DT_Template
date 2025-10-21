@@ -1,0 +1,120 @@
+# Unreal Engine Generated Files
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Visual Studio files
+*.VC.db
+*.VC.VC.opendb
+*.VC.db
+*.VC.VC.opendb
+.vs/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio 2015/2017 cache/options directory
+.vs/
+# Uncomment if you have tasks that create the project's static files in wwwroot
+#wwwroot/
+
+# Visual Studio 2017 auto generated files
+Generated\ Files/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+
+# Build Results of an ATL Project
+[Dd]ebugPS/
+[Rr]eleasePS/
+dlldata.c
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# UE4/UE5 Editor crash logs
+*.ue4wine
+*.ue4editor
+*.ue4
+*.ue5
+
+# UE4/UE5 Project files
+*.uproject
+*.uplugin
+
+# UE4/UE5 Generated files
+*.generated.h
+*.generated.cpp
+
+# UE4/UE5 Intermediate files
+Intermediate/
+
+# UE4/UE5 Saved files
+Saved/
+
+# UE4/UE5 Build files
+Build/
+
+# UE4/UE5 Binaries
+Binaries/
+
+# UE4/UE5 Derived Data Cache
+DerivedDataCache/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Rider IDE
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Ignore .uproject and .uplugin files (but keep them in the repository)
+#!*.uproject
+#!*.uplugin
+
+# Ignore content files (uasset, umap) but keep source code
+#Content/
+#Plugins/*/Content/
+
+# Keep source code files
+!Source/
+!Plugins/*/Source/
